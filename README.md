@@ -17,4 +17,4 @@
 - 有有效签注的往来港澳通行证
 - 12306 提前买好的高铁票
 
-在线游玩：https://qiyana1212.github.io/3d-simulated-travel-guide-shenzhen-hongkong/
+在线游玩：https://qiyanayyds.github.io/3d-simulated-travel-guide-shenzhen-hongkong/
